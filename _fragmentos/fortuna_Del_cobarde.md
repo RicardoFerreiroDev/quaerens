@@ -26,7 +26,7 @@ Qué extraña la eternidad que puede albergar un instante. Un beso cuya existenc
 
 Pero si todo cuanto encontrase en ella fuese ese arrebato, ¿qué diferencia habría entre amarla y amar mi propia dicha?
 
-Con ella no experimento esa constante necesidad de corregirme, de medir mis palabras, de examinar cada uno de mis gestos antes de permitirme realizarlos. No me avergüenza tanto la torpeza de ser quien soy. ¿No es extraordinario que sea precisamente en presencia de otra persona donde uno encuentre la libertad de estar consigo mismo? Había supuesto que la intimidad exigiría algún sacrificio de mi naturaleza, que para hacerme digno del afecto ajeno habría de renunciar a ciertas partes de mí. Y he descubierto, en cambio, que hay afectos cuya virtud consiste en reconciliarnos con aquello que durante tanto tiempo nos habíamos reprochado.
+Con ella no experimento esa constante necesidad de corregirme, de medir mis palabras, de examinar cada uno de mis gestos antes de permitirme realizarlos. No me avergüenza tanto la torpeza de ser quien soy. ¿No es extraordinario que sea precisamente en presencia de otra persona donde uno encuentre la libertad de estar consigo mismo? Había supuesto que la intimidad exigiría algún sacrificio de mi naturaleza, que para hacerme digno del afecto ajeno habría de renunciar a ciertas partes de mí.
 
 Y quisiera, sobre todo, que también ella encontrase en mí semejante libertad. ¡De qué serviría la dicha de sentirme comprendido si fuese incapaz de ofrecerle a ella esa misma comprensión! No quisiera amarla únicamente por la felicidad que me procura, pues habría en ello una forma particularmente refinada de egoísmo. Quisiera que su felicidad me fuese querida incluso cuando no tuviese su origen en mí.
 
